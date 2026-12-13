@@ -9,6 +9,7 @@ module yeppo.yeppo {
     requires org.kordamp.ikonli.javafx;
     requires org.kordamp.bootstrapfx.core;
     requires eu.hansolo.tilesfx;
+    requires de.mkammerer.argon2.nolibs;
 
     opens yeppo.yeppo to javafx.fxml;
     exports yeppo.yeppo;
